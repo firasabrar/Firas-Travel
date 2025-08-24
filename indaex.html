@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Travelling - Firas Abrar Naufi</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f7fa;
+      color: #333;
+    }
+    header {
+      background: #1e88e5;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #1565c0;
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    .gallery-item {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    footer {
+      background: #1e88e5;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Blog Travelling Indonesia</h1>
+    <p>Firas Abrar Naufi - Kelas XII-7 Informatika-4</p>
+  </header>
+
+  <nav>
+    <a href="#bali">Bali</a>
+    <a href="#borobudur">Borobudur</a>
+    <a href="#lombok">Lombok</a>
+    <a href="#papua">Papua</a>
+    <a href="#toba">Danau Toba</a>
+    <a href="#bromo">Bromo</a>
+  </nav>
+
+  <div class="container">
+    <h2>Destinasi Wisata Terpopuler</h2>
+    <div class="gallery">
+      <div class="gallery-item" id="bali">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/68/Kuta_Beach_Bali.jpg" alt="Pantai Kuta Bali">
+        <p><b>Bali</b> – Pantai Kuta, Ubud, Tanah Lot</p>
+      </div>
+      <div class="gallery-item" id="borobudur">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Borobudur-Nothwest-view.jpg" alt="Candi Borobudur">
+        <p><b>Jogja</b> – Candi Borobudur, Malioboro, Gunung Merapi</p>
+      </div>
+      <div class="gallery-item" id="lombok">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Gili_Trawangan_Lombok_Indonesia.jpg" alt="Gili Trawangan Lombok">
+        <p><b>Lombok</b> – Gili Trawangan, Pantai Pink</p>
+      </div>
+      <div class="gallery-item" id="papua">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/1f/Raja_Ampat_islands.jpg" alt="Raja Ampat Papua">
+        <p><b>Papua</b> – Raja Ampat, surga bawah laut Indonesia</p>
+      </div>
+      <div class="gallery-item" id="toba">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Lake_Toba_Samosir_Island.jpg" alt="Danau Toba Sumatera">
+        <p><b>Sumatera Utara</b> – Danau Toba, Pulau Samosir</p>
+      </div>
+      <div class="gallery-item" id="bromo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/01/Mount_Bromo_in_East_Java.jpg" alt="Gunung Bromo Jawa Timur">
+        <p><b>Jawa Timur</b> – Gunung Bromo, Kawah Ijen</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Blog Travelling Indonesia | Dibuat oleh Firas Abrar Naufi</p>
+  </footer>
+</body>
+</html>
